@@ -1,16 +1,16 @@
-###Mida meie veebileht tutvustab ja mis on selle eesmärk?
+### Mida meie veebileht tutvustab ja mis on selle eesmärk?
 Veebilehe sisuks valisime arvuti arhitektuuri, kuna hetkel on käsil ka aine "Arvuti arhitektuur ja riistvara" ning tundus mõistlik, et lisaks veebilehe tegemisega seotud tehniliste oskuste õppimisele, saab samal ajal kinnistada ka teadmisi arvuti arhitektuurist. Kuna lisaks loengumaterjalidele ei olnud internetist arvuti arhitektuuri ja näiteks protsessori kohta palju infot leida või see info ei olnud kompaktselt esitatud, siis võiks see leht olla kasulik ka kaastundgitele. Võimalik, et seda tuleks siiski sel juhul veel edasi arendada nii info, kui tehnise poole pealt.
 
-###Tiimiliikmed:
+### Tiimiliikmed:
 * Kalmer Kaurson
 * Kristjan Korela
 * Hardo Post
 
-###Milline oli tiimisisene tööjaotus:
+### Milline oli tiimisisene tööjaotus:
 Jaotasime töö veebilehe sisust lähtudes. Kuna kokku tuli kolm lehte, siis igaüks valis meelepärase valdkonna arvuti arhitektuurist ja pani selle ühele lehele. Üldjoontes leppisime siiski kokku, et järjestus oleks loogiline. Hardo tegi üldisema sisuga esilehe, mis oli sissejuhatuseks keerulisemale Kristjani poolt koostatud masinkoodi lehele ja samuti Kalmeri poolt koostatud arvuti skeemide lehele.
 Tehnilisi kogemusi ja probleeme lahendasime läbi Facebooki chati. 
 
-###Milliseid probleeme ette tuli?
+### Milliseid probleeme ette tuli?
 Võib vist öelda, et kõikidel osapooltel oli probleeme või kulus palju aega paljude lihtsate protseduuride peale, näiteks teksti paigutamise lehe keskele või kuhugi äärde, mis MS Wordi failis, aga CSS-iga võib tund aega ära kulutada, et sobivat lahendust kätte saada.
 
 
