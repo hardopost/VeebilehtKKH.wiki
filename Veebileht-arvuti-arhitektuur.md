@@ -22,5 +22,6 @@ Võib vist öelda, et kõikidel osapooltel oli probleeme või kulus palju aega p
 ### Kasutatud materjal:
 * Wikipedia - https://en.wikipedia.org/wiki/Word_(computer_architecture)
 * Vikipeedia - https://et.wikipedia.org/wiki/Kahendarv
-
+* Vikipeedia - https://et.wikipedia.org/wiki/Multipleksor
+* Vikipeedia - https://et.wikipedia.org/wiki/Aritmeetika-loogikaplokk
 
