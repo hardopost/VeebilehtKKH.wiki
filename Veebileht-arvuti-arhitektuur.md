@@ -11,7 +11,7 @@ Jaotasime töö veebilehe sisust lähtudes. Kuna kokku tuli kolm lehte, siis iga
 Tehnilisi kogemusi ja probleeme lahendasime läbi Facebooki chati. 
 
 ### Milliseid probleeme ette tuli?
-Võib vist öelda, et kõikidel osapooltel oli probleeme või kulus palju aega paljude lihtsate protseduuride peale, näiteks teksti paigutamise lehe keskele või kuhugi äärde, mis MS Wordi failis, aga CSS-iga võib tund aega ära kulutada, et sobivat lahendust kätte saada.
+Võib vist öelda, et kõikidel osapooltel oli probleeme või kulus palju aega paljude lihtsate protseduuride peale, näiteks teksti paigutamise lehe keskele või kuhugi äärde, mis MS Wordi failis on lihtne, aga CSS-iga võib tund aega ära kulutada, et sobivat lahendust kätte saada.
 
 
 ### Kasutatud tehniline materjal:
