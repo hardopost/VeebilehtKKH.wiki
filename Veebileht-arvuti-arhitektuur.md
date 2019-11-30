@@ -1,5 +1,5 @@
 ### Mida meie veebileht tutvustab ja mis on selle eesmärk?
-Veebilehe sisuks valisime arvuti arhitektuuri, kuna hetkel on käsil ka aine "Arvuti arhitektuur ja riistvara" ning tundus mõistlik, et lisaks veebilehe tegemisega seotud tehniliste oskuste õppimisele, saab samal ajal kinnistada ka teadmisi arvuti arhitektuurist. Kuna lisaks loengumaterjalidele ei olnud internetist arvuti arhitektuuri ja näiteks protsessori kohta palju infot leida või see info ei olnud kompaktselt esitatud, siis võiks see leht olla kasulik ka kaastundgitele. Võimalik, et seda tuleks siiski sel juhul veel edasi arendada nii info, kui tehnilise poole pealt.
+Veebilehe sisuks valisime arvuti arhitektuuri, kuna hetkel on käsil ka aine "Arvuti arhitektuur ja riistvara" ning tundus mõistlik, et lisaks veebilehe tegemisega seotud tehniliste oskuste õppimisele, saab samal ajal kinnistada ka teadmisi arvuti arhitektuurist. Kuna lisaks loengumaterjalidele ei olnud internetist arvuti arhitektuuri ja näiteks protsessori kohta palju infot leida või see info ei olnud kompaktselt esitatud, siis võiks see leht olla kasulik ka kaastudengitele. Võimalik, et seda tuleks siiski sel juhul veel edasi arendada nii info, kui tehnilise poole pealt.
 
 ### Tiimiliikmed:
 * Kalmer Kaurson
